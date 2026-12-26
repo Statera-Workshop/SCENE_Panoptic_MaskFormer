@@ -1,0 +1,17 @@
+{
+ "name": "scene_maskformer",
+ "group": "SCENE",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "above the reference, repeatable",
+ "metric": "mIoU (17 classes)",
+ "value": 0.6004,
+ "chance": 0.0202,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.003,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 15:20",
+ "notes": "MaskFormer (Cheng et al. 2021), facebook/maskformer-swin-tiny-coco through transformers (weights CC BY-NC 4.0), semantic map from the panoptic model; 250 frames; IoU road 0.83, sidewalk 0.55, building 0.70, wall 0.12, fence 0.50, traffic light 0.57, traffic sign 0.04, vegetation 0.90, terrain 0.77, sky 0.88, person 0.63, car 0.78, truck 0.20, bus 0.68, train 0.90, motorcycle 0.54, bicycle 0.63; repeat agreement 1.00000; seed 777"
+}
